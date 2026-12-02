@@ -1,4 +1,4 @@
-/* Compass Digital — Portfolio Website Service
+/* FOLIOFORM — portfolio website service by Compass Digital
    Vanilla JS + GSAP/ScrollTrigger (+ Lenis smooth scroll). Content is fully
    visible without JS; motion is layered on only when it is safe to do so. */
 (function () {

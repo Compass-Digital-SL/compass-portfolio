@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Compass Digital — Portfolio Website Service
+   FOLIOFORM — portfolio website service by Compass Digital
    Direction: The Personal Showcase Studio
    ========================================================================== */
 
@@ -774,3 +774,9 @@ em { font-style: italic; }
   .opp__state--site { grid-column: 1 / -1; }
   .opp__state--cv .cv { aspect-ratio: 1 / 1.1; }
 }
+
+/* FOLIOFORM wordmark */
+.brand__word { font-weight: 500; letter-spacing: .12em; font-size: 1.2rem; }
+.brand__word b { font-weight: 800; }
+.footer__base a { text-decoration: underline; text-underline-offset: .2em; }
+.footer__base a:hover { color: var(--accent); }
